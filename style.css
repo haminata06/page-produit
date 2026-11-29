@@ -1,0 +1,123 @@
+/* ////////////////////////////////////////////////////////////////Header/////////////////////////////////////////////////////////// */
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+header{
+position:fixed;
+width: 100%;
+top: 0;
+left: 0;
+z-index: 1000;
+background-color: rgb(102, 100, 100)
+}
+header:hover{
+    background-color:rgb(159, 158, 158);
+}
+.navigation{
+    flex: 1;
+    display: flex;
+    gap: 200px;
+    justify-content: space-around;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.logo img{
+    width: 50px;
+    height: 50px;
+
+}
+.navigation a{
+    text-decoration: none;
+    align-items: center;
+    display: contents;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.navigation a svg {
+    width: 16px;
+    height: 16px;
+    display: flex;
+}
+.entête{
+    flex: 1;
+    display: flex;
+    gap: 35px;
+    text-decoration:none;
+    list-style: none;
+}
+.icons{
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+.button{
+    padding: 10px;
+    border-radius: 100px;
+    border: 10px;
+}
+/* /////////////////////////////////////////////////////////////////////////////hero////////////////////////////////////////// */
+.hero{
+    background:
+    linear-gradient(rgba(142, 167, 176, 0.25), rgba(47, 36, 71, 0.388)),
+    url("images/Bannière\ technologique\ élégante\ SMARIX.png") center / cover;
+    padding: 300px 200px 100px;
+}
+.hero p{
+    font-family:'Times New Roman', Times, serif;
+    font-size: xx-large;
+    justify-content: center;
+}
+/* //////////////////////////////////////////////////////////////////////CARTES///////////////////////////////////////////////////// */
+.indication{
+    margin-top: 50px;
+    text-align: center;
+    align-items: center;
+    font-size: xx-large;
+    border-radius: 200px;
+}
+.cartes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    justify-content: center;
+}
+.carte{
+    flex: 1 1 200px;
+    padding: 10px 10px 10px;
+    border: 50px;
+    border-radius: 100px;
+    transition: transform 0.3s;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.carte img{ 
+    width: 100%;
+    height: 260px;
+    border-radius: 5px;
+    flex-direction: column;
+}
+.carte-contenu{
+    text-align: center;
+    padding: 5px;
+    font-size: large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.carte:hover {
+    transform: translateY(6px);
+    border: black;
+}
+.carte-contenu:hover{
+   background-color: rgba(233, 240, 238, 0.514);
+}
+.barré{
+    text-decoration: line-through;
+    color: rgb(114, 113, 113);
+}
+.réel{
+    color: rgb(99, 99, 229);
+}
