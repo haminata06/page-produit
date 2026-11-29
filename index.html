@@ -16,7 +16,7 @@
             <div class="menu">
                 <ul class="entête">
                     <li><a href="#">Home</a></li>
-                    <li><a href="#">Shop</a></li>
+                    <li><a href="#images">Shop</a></li>
                     <li><a href="#">Categories</a></li>
                     <li><a href="#">New Arrivals</a></li>
                     <li><a href="#">Best Sellers</a></li>
@@ -42,17 +42,19 @@
     </header>
     <!-- ////////////////////////////////Les différentes sections///////////////////////////////////////////// -->
     <main>
+        <!-- ////////////////////////////////////////SECTION HERO///////////////////////////////////////////////////////////////////// -->
         <section class="hero">
             <div>
                 <p>Innovation Meets Style</p>
-                <button>Discover Now</button>
+                <a href="#img"><button>Discover Now</button></a>
             </div>
         </section>
-        <section>
-            <p class="indication"><button> THE SALE</button></p>
-            <div class="cartes">
+        <!-- //////////////////////////////////////SECTION IMAGES///////////////////////////////////////////////////////////////// -->
+        <section id="img">
+            <p class="indication"><a href="#"><button>SHOP THE SALE</button></a></p>
+            <div  class="cartes">
                 <div class="carte">
-                    <img src="images/bluetooth-speaker.png" alt="" width="100" height="100" >
+                    <img src="images/bluetooth-speaker.png" alt="" width="40" height="40" >
                     <div class="carte-contenu">
                         <p>bluetooth-speaker</p>
                         <p class="réel">$100.99</p>
@@ -149,6 +151,33 @@
                 </div>
             </div>
 
+        </section>
+        <!-- //////////////////////////////////////////////SECTION WHY CHOOSE///////////////////////////////////////////////////////// -->
+        <section>
+            <p class="indication"><a href="#"><button>WHY CHOOSE SMARIX?</button></a></p>
+            <p class="sous-titre">Making Your Tech Shopping Simple and Enjoyable</p>
+            <div class="why">
+                <div class="why-carte">
+                    <i data-lucide="badge-check"></i>
+                    <p class="def">Quality Products</p>
+                    <p>Carefully selected gadgets for your everyday needs</p>
+                </div>
+                <div class="why-carte">
+                    <i data-lucide="truck"></i>
+                    <p class="def">Fast Delivery</p>
+                    <p>Get your favorite gadgets delivered to your doorstep</p>
+                </div>
+                <div class="why-carte">
+                    <i data-lucide="shield-check"></i>
+                    <p class="def">Secure Shopping</p>
+                    <p>Enjoy a simple and secure shopping experience</p>
+                </div>
+                <div class="why-carte">
+                    <i data-lucide="heart-handshake"></i>
+                    <p class="def">Customer Satisfaction</p>
+                    <p>Your satisfaction is always our priority</p>
+                </div>
+            </div>
         </section>
     </main>
     <footer></footer>
