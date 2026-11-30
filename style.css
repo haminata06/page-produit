@@ -208,3 +208,40 @@ button:hover{
 .ligne button{
     background-color: aqua;
 }
+/* ///////////////////////////////////////////////////////////////FOOTER///////////////////////////////////////////////////////////////// */
+.pied{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+.dessus{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+}
+.pied-logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: large;
+}
+.social-icons{
+    width: 16px;
+    height: 16px;
+    display: flex;
+    gap: 30px;
+    font-size: x-large;
+}
+.social-icons a{
+ color: rgb(38, 38, 141);
+}
+.separator {
+    width: 80%;
+    border: none;
+    border-top: 1px solid #9095e6;
+    margin: 20px auto;
+}
