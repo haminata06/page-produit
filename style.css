@@ -10,7 +10,6 @@ width: 100%;
 top: 0;
 left: 0;
 z-index: 1000;
-background-color: rgb(172, 171, 171);
 }
 header:hover{
   background-color:white;
@@ -43,6 +42,7 @@ header:hover{
     width: 16px;
     height: 16px;
     display: flex;
+    color: white;
 }
 .navigation a:hover{
     color: rgb(153, 153, 224);
@@ -54,10 +54,10 @@ header:hover{
     text-decoration:none;
     list-style: none;
 }
-.icons{
+.icons {
     align-items: center;
     display: flex;
-    gap: 20px;
+    gap: 10px;
 }
 button{
     text-decoration: none;
@@ -75,9 +75,18 @@ button:hover{
 }
 /* /////////////////////////////////////////////////////////////////////////////hero////////////////////////////////////////// */
 .hero{
-    background:
-    linear-gradient(rgba(142, 167, 176, 0.25), rgba(47, 36, 71, 0.388)),
-    url("images/Bannière\ technologique\ élégante\ SMARIX.png") center / cover;
+    background-image: 
+        linear-gradient(
+            90deg,
+            transparent 45%,
+            rgba(16, 47, 104, 0.15) 75%,
+            rgba(16, 47, 104, 0.35) 100%
+        ),
+        url("images/Gadgets\ élégants\ sur\ podium\ moderne.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 300px 200px 100px;
 }
 .hero p{
@@ -144,12 +153,12 @@ button:hover{
     align-items: center;
 }
 .why [data-lucide]{
-    color: rgb(218, 150, 24);
+    color: white;
     stroke-width: 1.5;
-    background-color:#FEEBD9;
+    background-color:blue;
     border-radius: 20px;
-    width: 30px;
-    height: 30px;
+    width: 20px;
+    height: 20px;
     justify-content: center;
     align-items: center;
     line-height: 0px;
@@ -188,8 +197,8 @@ button:hover{
   justify-content: center;
 }
 [data-lucide="send"] {
-    transform: rotate(-5deg);
-    stroke-width: 1.5;
+    transform: rotate(-2deg);
+    stroke-width: 1;
     width: 15px;
     height: 15px;
 }
@@ -200,20 +209,26 @@ button:hover{
 .ligne button{
     width: 100%;
     padding: 12px 14px;
-    border: 2px solid #e1dbd2;
+    border: 2px solid  rgb(38, 38, 141);
     border-radius: 50px;
     background: rgba(255, 255, 255, 0.525);
     font: inherit; 
+    color: white;
 }
 .ligne button{
-    background-color: aqua;
+    background-color: rgb(38, 38, 141);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: large;
 }
 /* ///////////////////////////////////////////////////////////////FOOTER///////////////////////////////////////////////////////////////// */
 .pied{
     background-color: black;
     color: white;
     text-align: center;
-    margin: 0;
+    margin-top: 70px;
+    width: 100%;
 }
 .dessus{
     display: flex;
