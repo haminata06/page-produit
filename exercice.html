@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ma première page </title>
+</head>
+<body>
+    <h1>Mon profil</h1>
+    <p>AMINATA DOUMBOUYA</p>
+    <strong>Mon âge est: 20 ans</strong>
+    <em>Je poursuis mes études en Génie informatique</em>
+    <hr>
+    <p>les liens</p>
+    <a href="https://www.google.co.ma/index.html?zx=1797247117919">le lien vers Google</a>
+    <br>
+    <a href="https://www.youtube.com/">le lien vers Youtube</a>
+    <img src="images/Casque JBL sans fil noir sur fond blanc.png" alt="Un casque JBL" width="100" height="100"> 
+    <ul>
+        <li>Langage Golang</li>
+        <li>Langage C</li>
+        <li>Langage Python</li>
+        <li>Langage C#</li>
+        <li>Langage PHP</li>
+    </ul>
+    <ol>
+        <li>Télécharger et installer l'éditeur VsCode</li>
+        <li>Créer un fichier index.html</li>
+        <li>Structurer la page html valide avec l'élément html</li>
+        <li>Utiliser les balises header main section footer</li>
+        <li>installer les extensions go live par exemple pour voir l'interface du code</li>
+    </ol>
+    <dl>
+        <dt>Strong <dd> l'élément qui met un texte en gras</dd></dt>
+        <dt>em <dd> l'élément qui met un texte en italic</dd></dt>
+    </dl>
+    <hr>
+    <form>
+  <label for="nom">Nom et prénom</label>
+  <input type="text" id="nom" name="nom" autocomplete="name" required>
+  <br>
+  <label for="email">E-mail</label>
+  <input type="email" id="email" name="email" autocomplete="email" required>
+  <br>
+  <label for="mot de passe">Mot de passe</label>
+  <input type="password" id="mot de passe" name="mot de passe" autocomplete="mot de passe" required>
+<br>
+ <label for="email">Date de naissance :</label>
+<input type="date" id="naissance" name="date_naissance">
+
+  <br>
+  <label for="Sexe">Sexe</label>
+   <select id="destination" name="destination" required>
+        <option value="">Choisissez…</option>
+        <option value="Homme">Homme</option>
+        <option value="Femme">Femme</option>
+        <option value="Autre">Autre</option>
+   </select>
+  <br>
+  <label for="ville">ville</label>
+  <select name="ville" id="ville">
+    <option value="">Choisissez…</option>
+    <option value="Casablanca">Casablanca</option>
+    <option value="Rabat">Rabat</option>
+    <option value="Marackech">Marackech</option>
+    <option value="Mohamedia"> Mohamedia</option>
+  </select>
+  <br>
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="4"
+  placeholder="Commentaire"></textarea>
+<input type="checkbox" id="accord" name="accord" required>
+  <br>
+  <button>Envoyer</button>
+  </form>
+  <hr>
+  <table>
+    <thead>
+      <caption>liste des étudiants</caption>
+      <tr>
+        <th>ID</th>
+        <th>Nom</th>
+        <th>Prénom</th>
+        <th>Age</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Alami</td>
+        <td>Ahmed</td>
+        <td>22</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Benali</td>
+        <td>Sara</td>
+        <td>20</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Karim</td>
+        <td>Youssef</td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Haddad</td>
+        <td>Lina</td>
+        <td>21</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <video autoplay muted loop  width="600">
+    <source src="video/video_mp4_1.mp4" type="video/mp4">
+  </video>
+  <video autoplay muted loop  width="600">
+    <source src="video/video_mp4_2.mp4" type="video/mp4">
+  </video>
+  <audio controls>
+    <source src="audio/audio_1.mp3" type="audio/mpeg">
+  </audio>
+</body>
+</html>

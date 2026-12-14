@@ -63,15 +63,14 @@ button{
     text-decoration: none;
     padding: 10px;
     background:transparent;
-    color: #060229;
     font-size: x-large;
     border: none;
     font-family: 'Times New Roman', Times, serif;
     border-radius: 20px;
-     font-weight: 800;
+    font-weight: 800;
 }
 button:hover{
-   background-color:rgb(159, 158, 158);
+   /* background-color:rgb(159, 158, 158); */
 }
 /* /////////////////////////////////////////////////////////////////////////////hero////////////////////////////////////////// */
 .hero{
@@ -102,12 +101,14 @@ button:hover{
     font-size: xx-large;
     border-radius: 200px;
     line-height: 0px;
+    color: blue;
 }
 .cartes{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     justify-content: center;
+    background-color: #F0F2F5;
 }
 .carte{
     flex: 1 1 200px;
@@ -126,6 +127,7 @@ button:hover{
     border-radius: 5px;
     flex-direction: column;
     margin-top: 10px;
+    background-color: transparent;
 }
 .carte-contenu{
     text-align: center;
@@ -259,4 +261,17 @@ button:hover{
     border: none;
     border-top: 1px solid #9095e6;
     margin: 20px auto;
+}
+/* //////////////////////////////////////////////////////////////SECTION INFORMATIONS////////////////////////////////////////////////// */
+.sous-infos{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.information a{
+    text-decoration: none;
+    color: rgb(20, 63, 101);
+}
+.lien-footer{
+    list-style: none;
 }
