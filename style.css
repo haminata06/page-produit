@@ -136,9 +136,9 @@ button:hover{
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 .carte:hover {
-    transform: translateY(6px);
+    /* transform: translateY(6px); */
     border: 10px;
-    border: 2px solid rgb(125, 24, 168);
+    /* border: 2px solid rgb(125, 24, 168); */
 }
 .barré{
     text-decoration: line-through;
