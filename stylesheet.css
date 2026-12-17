@@ -1,0 +1,182 @@
+
+/* Style général du site */
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: black;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid orange;
+}
+
+header h2 {
+    color: white;
+    margin: 0;
+}
+
+header span {
+    color: orange;
+}
+
+/* MENU DE NAVIGATION */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* CONTENU PRINCIPAL */
+main {
+    min-height: 400px;
+    padding: 30px;
+    text-align: center;
+}
+
+/* TITRES */
+h1, h2 {
+    color: white;
+}
+
+h1 span {
+    color: orange;
+}
+
+/* PAGE ACCUEIL */
+.accueil {
+    padding-top: 50px;
+}
+
+.barre {
+    background-color: orange;
+    width: 150px;
+    height: 15px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* BOUTONS */
+button {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: white;
+    color: orange;
+}
+
+/* FORMATIONS */
+.formations-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.formation {
+    border: 1px solid white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.formation:hover {
+    border-color: orange;
+}
+
+/* IMAGE */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* TABLEAU DES ETUDIANTS */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 12px;
+}
+
+th {
+    background-color: orange;
+    color: white;
+}
+
+/* FORMULAIRES */
+form {
+    width: 50%;
+    margin: 20px auto;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    background-color: #222;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+input:focus, textarea:focus {
+    border-color: orange;
+    outline: none;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    border-top: 2px solid orange;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* ADAPTATION AUX PETITS ECRANS */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .formations-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form {
+        width: 90%;
+    }
+
+    table {
+        width: 100%;
+    }
+}
